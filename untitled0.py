@@ -15,6 +15,7 @@ print(" Student Attendance Checker ")
 # Get inputs
 student_name = input("Enter student name: ")
 course = input("Enter course name: ")
+birthyear = input("Enter birth year: ")
 
 total = int(input("Enter total number of classes: "))
 attended = int(input("Enter number of classes attended: "))
